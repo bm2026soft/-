@@ -1,0 +1,6 @@
+{
+  "name": "مندوب لايت",
+  "description": "تطبيق مندوب لايت لإدارة المبيعات الميدانية والمخزون والعملاء والفواتير والنسخ الاحتياطي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
